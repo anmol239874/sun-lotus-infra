@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Sun Lotus Infra</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/png" href="assets/nav-log.png" />
+    <style>
+      .page-hero {
+        min-height: 40vh;
+        padding-top: 140px;
+        padding-bottom: 60px;
+        background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+        display: flex;
+        align-items: flex-end;
+        position: relative;
+        overflow: hidden;
+      }
+      .page-hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: url("https://images.unsplash.com/photo-1497366216548-37526070297c?w=1920&q=50")
+          center/cover;
+        opacity: 0.1;
+      }
+      .page-hero-content {
+        position: relative;
+        z-index: 1;
+      }
+      .page-breadcrumb {
+        font-size: 0.75rem;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 16px;
+      }
+      .page-breadcrumb a {
+        color: rgba(255, 255, 255, 0.5);
+      }
+      .contact-full-grid {
+        display: grid;
+        grid-template-columns: 1fr 1.3fr;
+        gap: 80px;
+        align-items: start;
+      }
+      .contact-card {
+        background: var(--navy-light);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 36px;
+        margin-bottom: 24px;
+      }
+      .social-links {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .social-link {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 14px 18px;
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        font-size: 0.85rem;
+        color: rgba(255, 255, 255, 0.65);
+        transition: all 0.3s;
+      }
+      .social-link:hover {
+        border-color: var(--gold);
+        color: var(--white);
+        background: rgba(201, 168, 76, 0.06);
+      }
+      .social-icon {
+        width: 36px;
+        height: 36px;
+        background: var(--emerald-glow);
+        border-radius: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      @media (max-width: 768px) {
+        .contact-full-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="loader">
+      <div class="loader-inner">
+        <div class="loader-logo">SLI</div>
+        <div class="loader-bar"></div>
+      </div>
+    </div>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    <nav class="mobile-nav">
+      <a href="index.html">Home</a><a href="projects.html">Projects</a
+      ><a href="about.html">About Us</a><a href="index.html#blog">News</a
+      ><a href="contact.html">Contact</a>
+    </nav>
+    <header id="navbar" class="scrolled">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">
+          <div class="nav-logo-icon">🌸</div>
+          <div class="nav-logo-text">Sun Lotus Infra<span>Pvt. Ltd.</span></div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="index.html#blog">News</a></li>
+          <li>
+            <a
+              href="contact.html"
+              class="nav-cta"
+              style="background: var(--gold); color: var(--navy) !important"
+              >Get In Touch</a
+            >
+          </li>
+        </ul>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="container page-hero-content">
+        <div class="page-breadcrumb">
+          <a href="index.html">Home</a> / Contact
+        </div>
+        <div class="section-label">Reach Out</div>
+        <h1 class="section-title" style="font-size: clamp(2.5rem, 5vw, 4.5rem)">
+          Let's Start a <em>Conversation</em>
+        </h1>
+      </div>
+    </section>
+
+    <section style="background: var(--section-bg); padding: 100px 0">
+      <div class="container">
+        <div class="contact-full-grid">
+          <div class="reveal">
+            <div class="contact-card">
+              <div class="section-label" style="margin-bottom: 24px">
+                Direct Contact
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-icon">📞</div>
+                <div>
+                  <div class="contact-info-label">Phone</div>
+                  <div class="contact-info-value">
+                    <a href="tel:+917457924494">+91 74579 24494</a>
+                  </div>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-icon">✉️</div>
+                <div>
+                  <div class="contact-info-label">Email</div>
+                  <div class="contact-info-value">
+                    <a href="mailto:satyajeet7457@gmail.com"
+                      >satyajeet7457@gmail.com</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="contact-info-item" style="margin-bottom: 0">
+                <div class="contact-icon">📍</div>
+                <div>
+                  <div class="contact-info-label">Office Address</div>
+                  <div
+                    class="contact-info-value"
+                    style="color: rgba(255, 255, 255, 0.65)"
+                  >
+                    First Floor, B-90, Office No. 103,<br />B Block, Sector-63,
+                    Noida,<br />Gautam Buddha Nagar, UP – 201301
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="section-label" style="margin-bottom: 24px">
+                Follow Us
+              </div>
+              <div class="social-links">
+                <a
+                  href="https://www.facebook.com/profile.php?id=61584160599971"
+                  target="_blank"
+                  class="social-link"
+                >
+                  <div class="social-icon">f</div>
+                  Facebook – Sun Lotus Infra
+                </a>
+                <a
+                  href="https://www.linkedin.com/company/sun-lotus-infra/"
+                  target="_blank"
+                  class="social-link"
+                >
+                  <div class="social-icon">in</div>
+                  LinkedIn – Sun Lotus Infra
+                </a>
+                <a
+                  href="https://www.instagram.com/sunlotusinfra/"
+                  target="_blank"
+                  class="social-link"
+                >
+                  <div class="social-icon">ig</div>
+                  Instagram – @sunlotusinfra
+                </a>
+                <a
+                  href="https://www.youtube.com/@SUNLOTUSINFRA"
+                  target="_blank"
+                  class="social-link"
+                >
+                  <div class="social-icon">▶</div>
+                  YouTube – SUNLOTUSINFRA
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal" data-delay="150">
+            <div class="section-label">Send a Message</div>
+            <h2 class="section-title" style="margin-bottom: 32px">
+              We'd Love to <em>Hear From You</em>
+            </h2>
+            <!-- ⚠️ Replace YOUR_FORMSPREE_ID -->
+            <form
+              id="contact-form"
+              action="https://formspree.io/f/YOUR_FORMSPREE_ID"
+              method="POST"
+              class="contact-form"
+            >
+              <div
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px"
+              >
+                <div class="form-group">
+                  <label class="form-label">Full Name</label>
+                  <input
+                    type="text"
+                    name="name"
+                    class="form-input"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Phone Number</label>
+                  <input
+                    type="tel"
+                    name="phone"
+                    class="form-input"
+                    placeholder="+91 XXXXX XXXXX"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email Address</label>
+                <input
+                  type="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Interested In</label>
+                <select
+                  name="interest"
+                  class="form-input"
+                  style="cursor: pointer"
+                >
+                  <option value="" disabled selected>Select a Project</option>
+                  <option>Fab-Luxe Residencies (Noida)</option>
+                  <option>Crystal Valley Estates (Goa)</option>
+                  <option>Raghunandan Kanan (Ayodhya)</option>
+                  <option>Swarn Nagri Vrindavan</option>
+                  <option>General Enquiry</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Your Message</label>
+                <textarea
+                  name="message"
+                  class="form-textarea"
+                  placeholder="Tell us what you're looking for..."
+                  required
+                ></textarea>
+              </div>
+              <input
+                type="hidden"
+                name="_subject"
+                value="New Enquiry - Sun Lotus Infra Website"
+              />
+              <button
+                type="submit"
+                class="form-submit"
+                style="width: 100%; margin-top: 8px"
+              >
+                Send Message →
+              </button>
+              <button>
+                <a
+                  href="assets/Fab-Luxe-Residences-Customer-Deck.pdf"
+                  target="_blank"
+                  download
+                >
+                  📄 Download PDF
+                </a>
+              </button>
+            </form>
+            <div id="form-success" class="form-success">
+              ✓ Thank you! Our team will contact you within 24 hours.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="map-section">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14009.826985077361!2d77.36004468715818!3d28.616070000000008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cefe0372f4263%3A0x3f9fd506a973f539!2sSUN%20LOTUS%20INFRA%20Private%20Limited!5e0!3m2!1sen!2sin!4v1775651684772!5m2!1sen!2sin"
+        allowfullscreen=""
+        loading="lazy"
+        title="Office Location"
+      ></iframe>
+    </div>
+
+    <footer>
+      <div class="container">
+        <div class="footer-bottom">
+          <p class="footer-copy">
+            © 2026 Sun Lotus Infra Pvt. Ltd. All Rights Reserved.
+          </p>
+          <p class="footer-dev">
+            Designed & Developed by
+            <a href="mailto:satyajeet7457@gmail.com">Anmol Upadhyay</a>
+          </p>
+          <div class="footer-policy-links">
+            <a href="#">Privacy Policy</a><a href="#">Terms conditions</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

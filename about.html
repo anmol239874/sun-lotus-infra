@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us | Sun Lotus Infra</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/png" href="assets/nav-log.png" />
+    <style>
+      .page-hero {
+        min-height: 50vh;
+        padding-bottom: 80px;
+        padding-top: 140px;
+        background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+        display: flex;
+        align-items: flex-end;
+        position: relative;
+        overflow: hidden;
+      }
+      .page-hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: url("https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1920&q=50")
+          center/cover;
+        opacity: 0.1;
+      }
+      .page-hero-content {
+        position: relative;
+        z-index: 1;
+      }
+      .page-breadcrumb {
+        font-size: 0.75rem;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 16px;
+      }
+      .page-breadcrumb a {
+        color: rgba(255, 255, 255, 0.5);
+        transition: color 0.3s;
+      }
+      .page-breadcrumb a:hover {
+        color: var(--gold);
+      }
+      .vision-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+      .vision-img {
+        width: 100%;
+        border-radius: 8px;
+        aspect-ratio: 4/3;
+        object-fit: cover;
+      }
+      .stats-band {
+        background: var(--emerald);
+        padding: 60px 0;
+      }
+      .stats-row {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 40px;
+        text-align: center;
+      }
+      .stat-item {
+      }
+      .stat-num {
+        font-family: var(--font-display);
+        font-size: 3.5rem;
+        font-weight: 300;
+        color: var(--white);
+        line-height: 1;
+      }
+      .stat-label {
+        font-size: 0.75rem;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.7);
+        margin-top: 8px;
+      }
+      .team-card {
+        background: var(--navy-light);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 40px 36px;
+        text-align: center;
+      }
+      .team-avatar {
+        width: 80px;
+        height: 80px;
+        background: linear-gradient(
+          135deg,
+          var(--emerald),
+          var(--emerald-light)
+        );
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-display);
+        font-size: 2rem;
+        color: var(--white);
+        margin: 0 auto 20px;
+      }
+      .team-name {
+        font-family: var(--font-accent);
+        font-size: 1.3rem;
+        color: var(--white);
+        margin-bottom: 4px;
+      }
+      .team-role {
+        font-size: 0.78rem;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--gold);
+        margin-bottom: 16px;
+      }
+      .team-bio {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        line-height: 1.7;
+      }
+      @media (max-width: 768px) {
+        .vision-grid {
+          grid-template-columns: 1fr;
+        }
+        .stats-row {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="loader">
+      <div class="loader-inner">
+        <div class="loader-logo">SLI</div>
+        <div class="loader-bar"></div>
+      </div>
+    </div>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    <nav class="mobile-nav">
+      <a href="index.html">Home</a><a href="projects.html">Projects</a
+      ><a href="about.html">About Us</a><a href="index.html#blog">News</a
+      ><a href="contact.html">Contact</a>
+    </nav>
+    <header id="navbar" class="scrolled">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">
+          <link rel="icon" type="image/png" href="assets/nav-log.png" />
+          <div class="nav-logo-text">Sun Lotus Infra<span>Pvt. Ltd.</span></div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html" style="color: var(--gold)">About Us</a></li>
+          <li><a href="index.html#blog">News</a></li>
+          <li><a href="contact.html" class="nav-cta">Get In Touch</a></li>
+        </ul>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </header>
+
+    <section class="page-hero">
+      <div class="container page-hero-content">
+        <div class="page-breadcrumb">
+          <a href="index.html">Home</a> / About Us
+        </div>
+        <div class="section-label">Our Story</div>
+        <h1 class="section-title" style="font-size: clamp(2.5rem, 5vw, 4.5rem)">
+          Building <em>Legacies</em><br />Not Just Homes
+        </h1>
+      </div>
+    </section>
+
+    <section style="background: var(--section-bg); padding: 100px 0">
+      <div class="container">
+        <div class="vision-grid">
+          <div class="reveal">
+            <div class="section-label">Our Vision</div>
+            <h2 class="section-title">
+              Designed With Your <em>Lifestyle</em> in Mind
+            </h2>
+            <p
+              style="
+                font-size: 0.95rem;
+                color: rgba(255, 255, 255, 0.65);
+                line-height: 1.9;
+                margin: 24px 0;
+                font-weight: 300;
+              "
+            >
+              Sun Lotus Infra Pvt. Ltd. is a trusted name in the real estate
+              sector, known for delivering excellence through thoughtfully
+              crafted residential and commercial developments. We focus on
+              creating spaces that seamlessly blend luxury, functionality, and
+              modern design.
+            </p>
+            <p
+              style="
+                font-size: 0.95rem;
+                color: rgba(255, 255, 255, 0.65);
+                line-height: 1.9;
+                font-weight: 300;
+              "
+            >
+              With a strong commitment to quality, innovation, and customer
+              satisfaction, every project is developed with attention to detail
+              and long-term value in mind. Our expertise lies in transforming
+              visions into well-planned spaces that inspire comfort,
+              convenience, and growth.
+            </p>
+          </div>
+          <div class="reveal" data-delay="150">
+            <img
+              class="vision-img"
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700&q=80"
+              alt="Sun Lotus Vision"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="stats-band">
+      <div class="container">
+        <div class="stats-row">
+          <div class="stat-item reveal">
+            <div class="stat-num"><span data-count="4">0</span>+</div>
+            <div class="stat-label">Active Projects</div>
+          </div>
+          <div class="stat-item reveal" data-delay="100">
+            <div class="stat-num"><span data-count="500">0</span>+</div>
+            <div class="stat-label">Happy Families</div>
+          </div>
+          <div class="stat-item reveal" data-delay="200">
+            <div class="stat-num"><span data-count="5">0</span></div>
+            <div class="stat-label">Cities Covered</div>
+          </div>
+          <div class="stat-item reveal" data-delay="300">
+            <div class="stat-num"><span data-count="10">0</span>+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section style="background: var(--navy); padding: 100px 0">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: 64px" class="reveal">
+          <div class="section-label" style="justify-content: center">
+            Leadership
+          </div>
+          <h2 class="section-title">Meet Our <em>Director</em></h2>
+        </div>
+        <div style="max-width: 500px; margin: 0 auto" class="reveal">
+          <div class="team-card">
+            <div class="team-avatar">A</div>
+            <div class="team-name">Mr. Amit Maavi</div>
+            <div class="team-role">Director, Sun Lotus Infra Pvt. Ltd.</div>
+            <p class="team-bio">
+              "At Sun Lotus Infra, we envision real estate as more than just
+              development — it is the art of creating timeless spaces that
+              embody luxury, sophistication, and enduring value. Our philosophy
+              is rooted in a commitment to excellence, where every project is
+              thoughtfully curated to deliver not just residences, but elevated
+              living experiences."
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="footer-bottom">
+          <p class="footer-copy">
+            © 2026 Sun Lotus Infra Pvt. Ltd. All Rights Reserved.
+          </p>
+          <p class="footer-dev">
+            Designed & Developed by
+            <a href="mailto:satyajeet7457@gmail.com">Anmol Upadhyay</a>
+          </p>
+          <div class="footer-policy-links">
+            <a href="#">Privacy Policy</a><a href="#">Terms</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

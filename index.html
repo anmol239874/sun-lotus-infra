@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sun Lotus Infra Pvt. Ltd. – Luxury Real Estate in India. Premium residential and commercial developments crafted with excellence."
+    />
+    <title>Sun Lotus Infra | Luxury Real Estate</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/png" href="assets/nav-log.png" />
+  </head>
+  <body>
+    <!-- LOADER -->
+    <div id="loader">
+      <div class="loader-inner">
+        <div class="loader-logo">SLI</div>
+        <div class="loader-bar"></div>
+      </div>
+    </div>
+
+    <!-- CURSOR -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- MOBILE NAV -->
+    <nav class="mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About Us</a>
+      <a href="#blog">News</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- NAVBAR -->
+    <header id="navbar">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">
+          <img
+            src="assets/nav-log.png"
+            alt="Sun Lotus Infra Logo"
+            class="nav-logo-img"
+          />
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#blog">News</a></li>
+          <li><a href="contact.html" class="nav-cta">Get In Touch</a></li>
+        </ul>
+
+        <div class="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img
+          src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=80"
+          alt="Luxury Residence"
+          loading="eager"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+      <canvas class="hero-particles" id="particles"></canvas>
+      <div class="hero-content">
+        <div class="hero-eyebrow">Redefining Luxury Living</div>
+        <h1 class="hero-title">
+          Where Spaces
+          <em>Speak Elegance</em>
+        </h1>
+        <p class="hero-subtitle">
+          Thoughtfully crafted residences that blend modern architecture,
+          premium amenities, and a vision of timeless living.
+        </p>
+        <div class="hero-actions">
+          <a href="projects.html" class="btn-primary"
+            ><span>Explore Projects</span></a
+          >
+          <a href="contact.html" class="btn-ghost">
+            <div class="btn-ghost-icon">→</div>
+            Schedule a Visit
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-num"><span data-count="4">0</span>+</div>
+            <div class="hero-stat-label">Luxury Projects</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num"><span data-count="500">0</span>+</div>
+            <div class="hero-stat-label">Happy Families</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num"><span data-count="5">0</span></div>
+            <div class="hero-stat-label">Cities Covered</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===== MARQUEE ===== -->
+    <div class="marquee-section">
+      <div class="marquee-track">
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> Luxury Residences
+        </div>
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> Premium Locations
+        </div>
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> Goa Villas
+        </div>
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> Ayodhya Projects
+        </div>
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> Vrindavan Plots
+        </div>
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> Forbes Global Properties
+        </div>
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> AQI-Managed Living
+        </div>
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> Investment Opportunities
+        </div>
+        <!-- duplicate for seamless loop -->
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> Luxury Residences
+        </div>
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> Premium Locations
+        </div>
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> Goa Villas
+        </div>
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> Ayodhya Projects
+        </div>
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> Vrindavan Plots
+        </div>
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> Forbes Global Properties
+        </div>
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> AQI-Managed Living
+        </div>
+        <div class="marquee-item">
+          <span class="marquee-dot"></span> Investment Opportunities
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="projects-header reveal">
+          <div>
+            <div class="section-label">Our Portfolio</div>
+            <h2 class="section-title">Latest <em>Launches</em></h2>
+          </div>
+          <p class="section-subtitle">
+            Handpicked residential and investment projects in India's most
+            sought-after destinations.
+          </p>
+        </div>
+        <div class="projects-grid">
+          <!-- Card 1 - Large -->
+          <div class="project-card reveal" data-delay="0">
+            <img
+              class="project-card-img"
+              src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80"
+              alt="Fab Luxe Residences"
+            />
+            <div class="project-card-overlay">
+              <span class="project-tag">New Launch · Noida</span>
+              <h3 class="project-card-title">
+                Fab-Luxe Residencies<br />by Forbes Global Properties
+              </h3>
+              <p class="project-card-loc">
+                📍 Sector 150, Noida · AQI-Managed Luxury
+              </p>
+            </div>
+            <a href="projects.html" class="project-card-arrow">↗</a>
+          </div>
+          <!-- Card 2 -->
+          <div class="project-card reveal" data-delay="100">
+            <img
+              class="project-card-img"
+              src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=700&q=80"
+              alt="Crystal Valley Goa"
+            />
+            <div class="project-card-overlay">
+              <span class="project-tag">Premium Villas · Goa</span>
+              <h3 class="project-card-title">Crystal Valley Estates</h3>
+              <p class="project-card-loc">📍 Near MOPA Airport, Goa</p>
+            </div>
+            <a href="projects.html" class="project-card-arrow">↗</a>
+          </div>
+          <!-- Card 3 -->
+          <div class="project-card reveal" data-delay="200">
+            <img
+              class="project-card-img"
+              src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=700&q=80"
+              alt="Raghunandan Ayodhya"
+            />
+            <div class="project-card-overlay">
+              <span class="project-tag">Residential · Ayodhya</span>
+              <h3 class="project-card-title">Raghunandan Kanan</h3>
+              <p class="project-card-loc">📍 Ayodhya, Uttar Pradesh</p>
+            </div>
+            <a href="projects.html" class="project-card-arrow">↗</a>
+          </div>
+          <!-- Card 4 -->
+          <div class="project-card reveal" data-delay="300">
+            <img
+              class="project-card-img"
+              src="https://images.unsplash.com/photo-1605146769289-440113cc3d00?w=700&q=80"
+              alt="Swarn Nagri Vrindavan"
+            />
+            <div class="project-card-overlay">
+              <span class="project-tag">Plots · Vrindavan</span>
+              <h3 class="project-card-title">Swarn Nagri Vrindavan</h3>
+              <p class="project-card-loc">📍 Near NH-2, Yamuna Expressway</p>
+            </div>
+            <a href="projects.html" class="project-card-arrow">↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-images reveal">
+            <img
+              class="about-img-main"
+              src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=700&q=80"
+              alt="Modern Architecture"
+            />
+            <img
+              class="about-img-accent"
+              src="assets/about-thumb3.webp"
+              alt="Interior"
+            />
+            <div class="about-badge">
+              <div class="about-badge-num">10+</div>
+              <div class="about-badge-label">Years of<br />Excellence</div>
+            </div>
+          </div>
+          <div class="about-content reveal" data-delay="150">
+            <div class="section-label">Who We Are</div>
+            <h2 class="section-title">
+              Modern Spaces, <em>Timeless Comfort</em>
+            </h2>
+            <p class="about-text">
+              Sun Lotus Infra Pvt. Ltd. is a trusted name in the real estate
+              sector, known for delivering excellence through thoughtfully
+              crafted residential and commercial developments. We focus on
+              creating spaces that seamlessly blend luxury, functionality, and
+              modern design to enhance everyday living.
+            </p>
+            <p class="about-text" style="margin-top: -10px">
+              Driven by a forward-thinking approach, we continue to redefine
+              urban lifestyles by building environments that reflect trust,
+              sophistication, and a commitment to excellence.
+            </p>
+            <div class="about-features">
+              <div class="about-feature">
+                <div class="about-feature-icon">🏆</div>
+                <div class="about-feature-text">
+                  <strong>Award-Winning Design</strong> Architecture that speaks
+                  for itself
+                </div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">🌿</div>
+                <div class="about-feature-text">
+                  <strong>Wellness Living</strong> AQI-managed, eco-conscious
+                  spaces
+                </div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">📍</div>
+                <div class="about-feature-text">
+                  <strong>Prime Locations</strong> Curated destinations across
+                  India
+                </div>
+              </div>
+              <div class="about-feature">
+                <div class="about-feature-icon">💎</div>
+                <div class="about-feature-text">
+                  <strong>Premium Quality</strong> Uncompromising standards
+                </div>
+              </div>
+            </div>
+            <a href="about.html" class="btn-primary"
+              ><span>Discover Our Story</span></a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHY US ===== -->
+    <section class="why-section" id="why">
+      <div class="container">
+        <div style="text-align: center" class="reveal">
+          <div class="section-label" style="justify-content: center">
+            Why Choose Us
+          </div>
+          <h2 class="section-title">The <em>Sun Lotus</em> Difference</h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-card reveal" data-delay="0">
+            <div class="why-icon">🏗️</div>
+            <div class="why-num">01</div>
+            <h3 class="why-title">Quality Construction</h3>
+            <p class="why-desc">
+              Every project is built to exceed expectations with premium
+              materials and meticulous attention to detail.
+            </p>
+          </div>
+          <div class="why-card reveal" data-delay="100">
+            <div class="why-icon">📊</div>
+            <div class="why-num">02</div>
+            <h3 class="why-title">Smart Investment</h3>
+            <p class="why-desc">
+              Properties in high-growth locations with strong appreciation
+              potential and excellent connectivity.
+            </p>
+          </div>
+          <div class="why-card reveal" data-delay="200">
+            <div class="why-icon">🤝</div>
+            <div class="why-num">03</div>
+            <h3 class="why-title">Transparent Process</h3>
+            <p class="why-desc">
+              No hidden charges, clear documentation, and dedicated support
+              through every step of your journey.
+            </p>
+          </div>
+          <div class="why-card reveal" data-delay="300">
+            <div class="why-icon">🌟</div>
+            <div class="why-num">04</div>
+            <h3 class="why-title">Lifestyle Amenities</h3>
+            <p class="why-desc">
+              World-class amenities curated for modern living — from wellness
+              centres to smart home features.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIAL ===== -->
+    <section class="testimonial-section">
+      <div class="container">
+        <div class="testimonial-inner reveal">
+          <p class="testimonial-text">
+            "At Sun Lotus Infra, we envision real estate as more than just
+            development — it is the art of creating timeless spaces that embody
+            luxury, sophistication, and enduring value. Every project reflects
+            our unwavering commitment to excellence and the elevation of modern
+            living."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">
+              <img src="assets/testimonial-thumb.png" alt="Director" />
+            </div>
+            <div>
+              <div class="stars">★★★★★</div>
+              <div class="testimonial-name">Mr. Amit Maavi</div>
+              <div class="testimonial-role">
+                Director, Sun Lotus Infra Pvt. Ltd.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== BLOG ===== -->
+    <section class="blog-section" id="blog">
+      <div class="container">
+        <div class="reveal">
+          <div class="section-label">News & Insights</div>
+          <h2 class="section-title">Latest <em>Articles</em></h2>
+        </div>
+        <div class="blog-grid">
+          <div class="blog-card reveal" data-delay="0">
+            <div class="blog-card-img-wrap">
+              <img
+                class="blog-card-img"
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80"
+                alt="Luxury Real Estate"
+              />
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-date">June 2025</div>
+              <h3 class="blog-card-title">
+                Redefining Luxury Real Estate in India
+              </h3>
+              <p class="blog-card-excerpt">
+                Explore ultra-luxury properties curated with precision,
+                combining architectural brilliance, prime locations, and a
+                seamless living experience.
+              </p>
+              <a href="#" class="blog-read-more">Read More →</a>
+            </div>
+          </div>
+          <div class="blog-card reveal" data-delay="100">
+            <div class="blog-card-img-wrap">
+              <img
+                class="blog-card-img"
+                src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=600&q=80"
+                alt="Jewar Airport"
+              />
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-date">May 2025</div>
+              <h3 class="blog-card-title">
+                Why Jewar Airport Is a Game-Changer
+              </h3>
+              <p class="blog-card-excerpt">
+                The upcoming Noida International Airport is not just
+                infrastructure — it's a catalyst that will reshape real estate
+                values across the NCR region.
+              </p>
+              <a href="#" class="blog-read-more">Read More →</a>
+            </div>
+          </div>
+          <div class="blog-card reveal" data-delay="200">
+            <div class="blog-card-img-wrap">
+              <img
+                class="blog-card-img"
+                src="https://images.unsplash.com/photo-1590579491624-f98f36d4c763?w=600&q=80"
+                alt="Early Investors"
+              />
+            </div>
+            <div class="blog-card-body">
+              <div class="blog-date">April 2025</div>
+              <h3 class="blog-card-title">
+                New Hotspots for Early Real Estate Investors
+              </h3>
+              <p class="blog-card-excerpt">
+                Smart investors understand one simple rule — early entry into
+                emerging corridors delivers the highest long-term returns.
+              </p>
+              <a href="#" class="blog-read-more">Read More →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <div class="section-label">Reach Out</div>
+            <h2 class="section-title">
+              Find a Home That<br /><em>Reflects You</em>
+            </h2>
+            <p class="section-subtitle" style="margin-bottom: 48px">
+              Our team is here to guide you through every step — from inquiry to
+              possession.
+            </p>
+
+            <div class="contact-info-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <div class="contact-info-label">Call Us</div>
+                <div class="contact-info-value">
+                  <a href="tel:+917457924494">+91 74579 24494</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <div class="contact-info-label">Email Us</div>
+                <div class="contact-info-value">
+                  <a href="mailto:satyajeet7457@gmail.com"
+                    >satyajeet7457@gmail.com</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <div class="contact-info-label">Office</div>
+                <div
+                  class="contact-info-value"
+                  style="color: rgba(255, 255, 255, 0.65)"
+                >
+                  First Floor, B-90, Office No. 103,<br />B Block, Sector-63,
+                  Noida,<br />Gautam Buddha Nagar, UP – 201301
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="reveal" data-delay="150">
+            <!-- ⚠️ IMPORTANT: Replace YOUR_FORMSPREE_ID below -->
+            <!-- Go to formspree.io → New Form → Copy the form ID -->
+            <form
+              id="contact-form"
+              action="https://formspree.io/f/YOUR_FORMSPREE_ID"
+              method="POST"
+              class="contact-form"
+            >
+              <div class="form-group">
+                <label class="form-label">Your Name</label>
+                <input
+                  type="text"
+                  name="name"
+                  class="form-input"
+                  placeholder="Rahul Sharma"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Phone Number</label>
+                <input
+                  type="tel"
+                  name="phone"
+                  class="form-input"
+                  placeholder="+91 98765 43210"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email Address</label>
+                <input
+                  type="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="rahul@example.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Message</label>
+                <textarea
+                  name="message"
+                  class="form-textarea"
+                  placeholder="I am interested in..."
+                  required
+                ></textarea>
+              </div>
+              <input
+                type="hidden"
+                name="_subject"
+                value="New Enquiry - Sun Lotus Infra Website"
+              />
+              <button type="submit" class="form-submit">Send Message</button>
+            </form>
+            <div id="form-success" class="form-success">
+              ✓ Thank you! We'll get back to you within 24 hours.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MAP ===== -->
+    <div class="map-section">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14009.826985077361!2d77.36004468715818!3d28.616070000000008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cefe0372f4263%3A0x3f9fd506a973f539!2sSUN%20LOTUS%20INFRA%20Private%20Limited!5e0!3m2!1sen!2sin!4v1775651684772!5m2!1sen!2sin"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Sun Lotus Infra Office Location"
+      ></iframe>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="nav-logo">
+              <div class="nav-logo-icon">🌸</div>
+              <div class="nav-logo-text">
+                Sun Lotus Infra<span>Pvt. Ltd.</span>
+              </div>
+            </div>
+            <p class="footer-brand-desc">
+              A trusted destination for luxury homes, villas, and high-value
+              real estate investments across India's finest locations.
+            </p>
+            <div class="footer-socials">
+              <a
+                href="https://www.facebook.com/profile.php?id=61584160599971"
+                target="_blank"
+                class="footer-social"
+                title="Facebook"
+                >f</a
+              >
+              <a
+                href="https://www.linkedin.com/company/sun-lotus-infra/"
+                target="_blank"
+                class="footer-social"
+                title="LinkedIn"
+                >in</a
+              >
+              <a
+                href="https://www.instagram.com/sunlotusinfra/"
+                target="_blank"
+                class="footer-social"
+                title="Instagram"
+                >ig</a
+              >
+              <a
+                href="https://www.youtube.com/@SUNLOTUSINFRA"
+                target="_blank"
+                class="footer-social"
+                title="YouTube"
+                >▶</a
+              >
+            </div>
+          </div>
+          <div>
+            <div class="footer-heading">Quick Links</div>
+            <ul class="footer-links">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="projects.html">Our Projects</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="#blog">Blogs</a></li>
+              <li><a href="#blog">News</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-heading">Projects</div>
+            <ul class="footer-links">
+              <li><a href="projects.html">Fab-Luxe by Forbes</a></li>
+              <li><a href="projects.html">Crystal Valley – Goa</a></li>
+              <li><a href="projects.html">Raghunandan – Ayodhya</a></li>
+              <li><a href="projects.html">Swarn Nagri – Vrindavan</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-heading">Newsletter</div>
+            <p
+              style="
+                font-size: 0.82rem;
+                color: var(--text-muted);
+                margin-bottom: 16px;
+                line-height: 1.6;
+              "
+            >
+              Stay updated on new launches and exclusive investment
+              opportunities.
+            </p>
+            <form id="newsletter-form">
+              <div class="footer-newsletter">
+                <input type="email" placeholder="Your email address" required />
+                <button type="submit">Subscribe</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+      <p class="footer-copy">
+        © 2026 Sun Lotus Infra Pvt. Ltd. All Rights Reserved.
+        <img
+          src="assets/payment-img.png"
+          alt="Logo"
+          class="footer-logo-inline"
+        />
+      </p>
+      <br>
+      <p class="footer-dev">
+        Designed & Developed by
+        <a href="mailto:satyajeet7457@gmail.com">Anmol Upadhyay</a>
+      </p>
+
+      <div class="footer-policy-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
